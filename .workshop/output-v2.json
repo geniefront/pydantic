@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "shipments": [
+    {
+      "reference": "AB-001",
+      "city": "Oslo",
+      "quantity": 2,
+      "priority": "high"
+    },
+    {
+      "reference": "CD-052",
+      "city": "Dublin",
+      "quantity": 5,
+      "priority": "normal"
+    }
+  ]
+}
