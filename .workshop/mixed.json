@@ -1,0 +1,26 @@
+[
+  {
+    "ref": "AB-001",
+    "destination": " Oslo ",
+    "pieces": 2,
+    "service": "express"
+  },
+  {
+    "ref": "CD-052",
+    "destination": "Dublin",
+    "pieces": "5",
+    "service": "standard"
+  },
+  {
+    "ref": "AB-001",
+    "destination": " Oslo ",
+    "pieces": 2,
+    "service": "express"
+  },
+  {
+    "ref": "bad",
+    "destination": "Dublin",
+    "pieces": 5,
+    "service": "overnight"
+  }
+]
